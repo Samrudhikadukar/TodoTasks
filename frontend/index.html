@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Register & Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- REGISTER -->
+<div class="box" id="registerBox">
+  <h3>Register</h3>
+
+  <input type="text" id="rname" placeholder="Name">
+  <span class="error" id="rnameErr"></span>
+
+  <input type="email" id="remail" placeholder="Email">
+  <span class="error" id="remailErr"></span>
+
+  <input type="password" id="rpassword" placeholder="Password">
+  <span class="error" id="rpasswordErr"></span>
+
+  <button onclick="register()">Register</button>
+
+  <p>Already have account?
+    <a onclick="showLogin()">Login here</a>
+  </p>
+</div>
+
+<!-- LOGIN -->
+<div class="box" id="loginBox" style="display:none;">
+  <h3>Login</h3>
+<input type="username" id="lusername" placeholder="Username">
+  <span class="error" id="lusernameErr"></span>
+
+  <input type="email" id="lemail" placeholder="Email">
+  <span class="error" id="lemailErr"></span>
+
+  <input type="password" id="lpassword" placeholder="Password">
+  <span class="error" id="lpasswordErr"></span>
+
+  <button onclick="login()">Login</button>
+
+  <p>New user?
+    <a onclick="showRegister()">Register here</a>
+  </p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
